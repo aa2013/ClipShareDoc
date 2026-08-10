@@ -1,27 +1,73 @@
 {
   "downloads": {
     "Windows": {
-      "url": "https://download.clipshare.coclyun.top/releases/clipshare/1.5.1/clipshare-1.5.1+28-windows-setup.exe",
-      "version": "1.5.1"
+      "url": "https://download.clipshare.coclyun.top/releases/clipshare/1.5.2/clipshare-1.5.2+29-windows-setup.exe",
+      "version": "1.5.2"
     },
     "Android": {
-      "url": "https://download.clipshare.coclyun.top/releases/clipshare/1.5.0/app-arm64-v8a-release-v1.5.0.apk",
-      "version": "1.5.0"
+      "url": "https://download.clipshare.coclyun.top/releases/clipshare/1.5.2/app-arm64-v8a-release-v1.5.2.apk",
+      "version": "1.5.2"
     },
     "Linux": {
-      "url": "https://download.clipshare.coclyun.top/releases/clipshare/1.5.1/clipshare-1.5.1+28-linux.deb",
-      "version": "1.5.1"
+      "url": "https://download.clipshare.coclyun.top/releases/clipshare/1.5.2/clipshare-1.5.2+29-linux.deb",
+      "version": "1.5.2"
     },
     "MacOS": {
-      "url": "https://download.clipshare.coclyun.top/releases/clipshare/1.5.1/clipshare-1.5.1+28-macos.dmg",
-      "version": "1.5.1"
+      "url": "https://download.clipshare.coclyun.top/releases/clipshare/1.5.2/clipshare-1.5.2+29-macos.dmg",
+      "version": "1.5.2"
     },
     "IOS": {
-      "url": "https://download.clipshare.coclyun.top/releases/clipshare/1.5.0/clipshare-1.5.0-27-nosign.ipa",
-      "version": "1.5.0"
+      "url": "https://download.clipshare.coclyun.top/releases/clipshare/1.5.2/clipshare-1.5.2-29-nosign.ipa",
+      "version": "1.5.2"
     }
   },
   "logs": [
+    {
+      "platform": "MacOS",
+      "date": "2026-08-10",
+      "version": {
+        "name": "1.5.2",
+        "code": "29"
+      },
+      "desc": "Note: This version is not compatible with connections from older devices(<1.5.0)\n🛠️ Fixed persistent GPU usage in the background\n🛠️ Fixed abnormal call volume issues in the storage forwarding service\n🛠️ Fixed the issue where direct LAN connection and storage service did not switch automatically on network change\n🛠️ Fixed regex rule exceptions causing short-circuit and data not being recorded\n⚡ Improved skip when regex rules are empty\n⚡ Improved storage forwarding stability, requires updating notification service to v1.2.0+\n⚡ Improved removing illegal characters from file names when receiving files"
+    },
+    {
+      "platform": "Linux",
+      "date": "2026-08-10",
+      "version": {
+        "name": "1.5.2",
+        "code": "29"
+      },
+      "desc": "Note: This version is not compatible with connections from older devices(<1.5.0)\n🛠️ Fixed persistent GPU usage in the background\n🛠️ Fixed abnormal call volume issues in the storage forwarding service\n🛠️ Fixed the issue where direct LAN connection and storage service did not switch automatically on network change\n🛠️ Fixed regex rule exceptions causing short-circuit and data not being recorded\n⚡ Improved skip when regex rules are empty\n⚡ Improved storage forwarding stability, requires updating notification service to v1.2.0+\n⚡ Improved removing illegal characters from file names when receiving files"
+    },
+    {
+      "platform": "Windows",
+      "date": "2026-08-10",
+      "version": {
+        "name": "1.5.2",
+        "code": "29"
+      },
+      "desc": "Note: This version is not compatible with connections from older devices(<1.5.0)\n🛠️ Fixed persistent GPU usage in the background\n🛠️ Fixed abnormal call volume issues in the storage forwarding service\n🛠️ Fixed the issue where direct LAN connection and storage service did not switch automatically on network change\n🛠️ Fixed regex rule exceptions causing short-circuit and data not being recorded\n⚡ Improved skip when regex rules are empty\n⚡ Improved storage forwarding stability, requires updating notification service to v1.2.0+\n⚡ Improved removing illegal characters from file names when receiving files\n⚡ Improved Win+V paste experience"
+    },
+    {
+      "platform": "Android",
+      "date": "2026-08-10",
+      "version": {
+        "name": "1.5.2",
+        "code": "29"
+      },
+      "desc": "Note: This version is not compatible with connections from older devices(<1.5.0)\n🛠️ Fixed persistent GPU usage in the background\n🛠️ Fixed abnormal call volume issues in the storage forwarding service\n🛠️ Fixed the issue where direct LAN connection and storage service did not switch automatically on network change\n🛠️ Fixed regex rule exceptions causing short-circuit and data not being recorded\n⚡ Improved skip when regex rules are empty\n⚡ Improved storage forwarding stability, requires updating notification service to v1.2.0+\n⚡ Improved removing illegal characters from file names when receiving files\n🛠️ Fixed Android image saving not working"
+    },
+    {
+      "platform": "IOS",
+      "date": "2026-08-10",
+      "version": {
+        "name": "1.5.2",
+        "code": "29"
+      },
+      "desc": "Note: This version is not compatible with connections from older devices(<1.5.0)\n🛠️ Fixed persistent GPU usage in the background\n🛠️ Fixed abnormal call volume issues in the storage forwarding service\n🛠️ Fixed the issue where direct LAN connection and storage service did not switch automatically on network change\n🛠️ Fixed regex rule exceptions causing short-circuit and data not being recorded\n⚡ Improved skip when regex rules are empty\n⚡ Improved storage forwarding stability, requires updating notification service to v1.2.0+\n⚡ Improved removing illegal characters from file names when receiving files"
+    },
+
     {
       "platform": "MacOS",
       "date": "2026-08-02",
@@ -49,6 +95,34 @@
       },
       "desc": "Note: This version is not very compatible with connections from older devices.(<1.5.0)\n🛠️ Fix desktop file drag and drop sending conflict"
     },
+
+    {
+      "platform": "MacOS",
+      "date": "2026-08-01",
+      "version": {
+        "name": "1.5.0",
+        "code": "27"
+      },
+      "desc": "Note: This version is not very compatible with connections from older devices.\\n✨ Added custom rule scripts\n✨ Added a maximum record length setting; content beyond the limit will be dropped\n✨ Added a keep-connection-on-network-switch setting, enabled by default\n✨ Added optional desktop notifications after receiving files\n✨ Added multi-select merge support in desktop popups\n✨ Added desktop support for dragging history items as files\n✨ Added desktop support for defining file/database storage paths via files or environment variables\n🛠️ Fixed desktop tray text not updating after switching languages\n🛠️ Fixed desktop touchpad scrolling not working\n⚡ Improved macOS response to Command + W\n⚡ Improved desktop popups with optional hide-on-focus-loss; when enabled, popups also close after double-click paste\n⚡ Improved desktop Esc behavior to exit multi-select and drawers\n⚡ Improved storage forwarding and device connection stability through refactoring\n⚡ Improved storage forwarding so the root path can be used for storage but cannot be used to start forward service\n⚡ Improved S3/WebDAV with configurable User-Agent support\n⚡ Improved multi-select merge copy to follow selection order instead of time order\n⚡ Improved network adapter filtering by excluding mobile data network rmnet_data\n⚡ Improved subnet-only scanning to be enabled by default\n⚡ Improved settings pages with search-based navigation\n⚡ Improved future release notes to be fetched by language\n⚡ Improved some translations\n⚡ Removed the search page\n⚡ Improved themes, settings, and other UI details"
+    },
+    {
+      "platform": "Linux",
+      "date": "2026-08-01",
+      "version": {
+        "name": "1.5.0",
+        "code": "27"
+      },
+      "desc": "Note: This version is not very compatible with connections from older devices.\\n✨ Added custom rule scripts\n✨ Added a maximum record length setting; content beyond the limit will be dropped\n✨ Added a keep-connection-on-network-switch setting, enabled by default\n✨ Added optional desktop notifications after receiving files\n✨ Added multi-select merge support in desktop popups\n✨ Added desktop support for dragging history items as files\n✨ Added desktop support for defining file/database storage paths via files or environment variables\n✨ Added clipboard listening support for Linux Wayland (ext-data-control)\n🛠️ Fixed desktop tray text not updating after switching languages\n🛠️ Fixed desktop touchpad scrolling not working\n⚡ Improved desktop popups with optional hide-on-focus-loss; when enabled, popups also close after double-click paste\n⚡ Improved desktop Esc behavior to exit multi-select and drawers\n⚡ Improved storage forwarding and device connection stability through refactoring\n⚡ Improved storage forwarding so the root path can be used for storage but cannot be used to start forward service\n⚡ Improved S3/WebDAV with configurable User-Agent support\n⚡ Improved multi-select merge copy to follow selection order instead of time order\n⚡ Improved network adapter filtering by excluding mobile data network rmnet_data\n⚡ Improved subnet-only scanning to be enabled by default\n⚡ Improved settings pages with search-based navigation\n⚡ Improved future release notes to be fetched by language\n⚡ Improved some translations\n⚡ Removed the search page\n⚡ Improved themes, settings, and other UI details"
+    },
+    {
+      "platform": "Windows",
+      "date": "2026-08-01",
+      "version": {
+        "name": "1.5.0",
+        "code": "27"
+      },
+      "desc": "Note: This version is not very compatible with connections from older devices.\\n✨ Added custom rule scripts\n✨ Added a maximum record length setting; content beyond the limit will be dropped\n✨ Added a keep-connection-on-network-switch setting, enabled by default\n✨ Added optional desktop notifications after receiving files\n✨ Added multi-select merge support in desktop popups\n✨ Added desktop support for dragging history items as files\n✨ Added desktop support for defining file/database storage paths via files or environment variables\n✨ Added support for taking over Win+V on Windows\n🛠️ Fixed desktop tray text not updating after switching languages\n🛠️ Fixed desktop touchpad scrolling not working\n⚡ Improved desktop popups with optional hide-on-focus-loss; when enabled, popups also close after double-click paste\n⚡ Improved desktop Esc behavior to exit multi-select and drawers\n⚡ Improved storage forwarding and device connection stability through refactoring\n⚡ Improved storage forwarding so the root path can be used for storage but cannot be used to start forward service\n⚡ Improved S3/WebDAV with configurable User-Agent support\n⚡ Improved multi-select merge copy to follow selection order instead of time order\n⚡ Improved network adapter filtering by excluding mobile data network rmnet_data\n⚡ Improved subnet-only scanning to be enabled by default\n⚡ Improved settings pages with search-based navigation\n⚡ Improved future release notes to be fetched by language\n⚡ Improved some translations\n⚡ Removed the search page\n⚡ Improved themes, settings, and other UI details"
+    },
     {
       "platform": "Android",
       "date": "2026-08-01",
@@ -67,6 +141,7 @@
       },
       "desc": "✨ Initial release"
     },
+
     {
       "platform": "MacOS",
       "date": "2026-05-16",

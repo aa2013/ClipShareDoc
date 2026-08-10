@@ -161,7 +161,7 @@ watch(showPlatform, async () => {
             </div>
             <div v-else class="log-list">
               <div class="log-item" v-for="item in logs">
-                <div class="log-date">{{ item['date'] }}</div>
+                <div class="log-date">v{{ item.version?.name }} · {{ item['date'] }}</div>
                 <pre class="log-desc">{{ item['desc'] }}</pre>
               </div>
             </div>

@@ -6,20 +6,54 @@ aside: "left"
 
 | 平台      | 架构          | 格式       | 下载                                                                                                         | 版本    | 备注             |
 |---------|-------------|----------|------------------------------------------------------------------------------------------------------------|-------|----------------|
-| Windows | x86_64      | exe      | [下载](https://download.clipshare.coclyun.top/releases/clipshare/1.5.1/clipshare-1.5.1+28-windows-setup.exe) | 1.5.1 | Windows10+，安装版 |
-| Windows | x86_64      | zip      | [下载](https://download.clipshare.coclyun.top/releases/clipshare/1.5.1/clipshare-1.5.1+28-windows-setup.zip)       | 1.5.1 | Windows10+，便携版 |
-| Android | arm64-v8a   | apk      | [下载](https://download.clipshare.coclyun.top/releases/clipshare/1.5.0/app-arm64-v8a-release-v1.5.0.apk)     | 1.5.0 | Android 7.0    |
-| Android | armeabi-v7a | apk      | [下载](https://download.clipshare.coclyun.top/releases/clipshare/1.5.0/app-armeabi-v7a-release-v1.5.0.apk)   | 1.5.0 | Android 7.0    |
-| Android | x86_64      | apk      | [下载](https://download.clipshare.coclyun.top/releases/clipshare/1.5.0/app-x86_64-release-v1.5.0.apk)        | 1.5.0 | Android 7.0    |
-| Linux   | x86_64      | AppImage | [下载](https://download.clipshare.coclyun.top/releases/clipshare/1.5.1/clipshare-1.5.1+28-linux.AppImage)    | 1.5.1 | -              |
-| Linux   | x86_64      | deb      | [下载](https://download.clipshare.coclyun.top/releases/clipshare/1.5.1/clipshare-1.5.1+28-linux.deb)         | 1.5.1 | -              |
-| Linux   | x86_64      | rpm      | [下载](https://download.clipshare.coclyun.top/releases/clipshare/1.5.1/clipshare-1.5.1+28-linux.rpm)         | 1.5.1 | -              |
-| MacOS   | 通用架构        | dmg      | [下载](https://download.clipshare.coclyun.top/releases/clipshare/1.5.1/clipshare-1.5.1+28-macos.dmg)         | 1.5.1 | MacOS 10.15+   |
-| IOS     | arm64        | ipa      | [下载](https://download.clipshare.coclyun.top/releases/clipshare/1.5.0/clipshare-1.5.0-27-nosign.ipa)        | 1.5.0 | IOS14+         |
+| Windows | x86_64      | exe      | [下载](https://download.clipshare.coclyun.top/releases/clipshare/1.5.2/clipshare-1.5.2+29-windows-setup.exe) | 1.5.2 | Windows10+，安装版 |
+| Windows | x86_64      | zip      | [下载](https://download.clipshare.coclyun.top/releases/clipshare/1.5.2/clipshare-1.5.2+29-windows-setup.zip) | 1.5.2 | Windows10+，便携版 |
+| Android | arm64-v8a   | apk      | [下载](https://download.clipshare.coclyun.top/releases/clipshare/1.5.2/app-arm64-v8a-release-v1.5.2.apk)     | 1.5.2 | Android 7.0    |
+| Android | armeabi-v7a | apk      | [下载](https://download.clipshare.coclyun.top/releases/clipshare/1.5.2/app-armeabi-v7a-release-v1.5.2.apk)   | 1.5.2 | Android 7.0    |
+| Android | x86_64      | apk      | [下载](https://download.clipshare.coclyun.top/releases/clipshare/1.5.2/app-x86_64-release-v1.5.2.apk)        | 1.5.2 | Android 7.0    |
+| Linux   | x86_64      | AppImage | [下载](https://download.clipshare.coclyun.top/releases/clipshare/1.5.2/clipshare-1.5.2+29-linux.AppImage)    | 1.5.2 | -              |
+| Linux   | x86_64      | deb      | [下载](https://download.clipshare.coclyun.top/releases/clipshare/1.5.2/clipshare-1.5.2+29-linux.deb)         | 1.5.2 | -              |
+| Linux   | x86_64      | rpm      | [下载](https://download.clipshare.coclyun.top/releases/clipshare/1.5.2/clipshare-1.5.2+29-linux.rpm)         | 1.5.2 | -              |
+| MacOS   | 通用架构        | dmg      | [下载](https://download.clipshare.coclyun.top/releases/clipshare/1.5.2/clipshare-1.5.2+29-macos.dmg)         | 1.5.2 | MacOS 10.15+   |
+| IOS     | arm64        | ipa      | [下载](https://download.clipshare.coclyun.top/releases/clipshare/1.5.2/clipshare-1.5.2-29-nosign.ipa)        | 1.5.2 | IOS14+         |
 
 > 更多历史版本请前往 [Github Releases](https://github.com/aa2013/ClipShare/releases) 下载。
 
 ## 📌 更新日志
+
+### 🏷️ v1.5.2 - 2026-08-10
+
+> 注意，此版本不兼容旧版本(<1.5.0)设备连接
+
+#### 通用
+
+🛠️ 修复 后台持续GPU占用问题  
+🛠️ 修复 存储中转服务异常调用量问题  
+🛠️ 修复 内网直连与存储服务在网络切换时不自动切换的问题  
+🛠️ 修复 正则规则执行异常时短路导致数据不记录  
+⚡ 优化 正则规则为空跳过  
+⚡ 优化 存储中转稳定性，需更新通知服务至 v1.2.0+  
+⚡ 优化 接收文件时去除文件名称里面的非法字符  
+
+#### Android
+
+🛠️ 修复 Android 保存图片无效的问题  
+
+#### Windows
+
+⚡ 优化 Win+V粘贴体验
+
+#### Linux
+
+--
+
+#### MacOS
+
+--
+
+#### iOS
+
+--
 
 ### 🏷️ v1.5.1 - 2026-08-02
 

@@ -6,20 +6,58 @@ aside: "left"
 
 | 平台      | 架构          | 格式       | 下载                                                                                                         | 版本    | 备注             |
 |---------|-------------|----------|------------------------------------------------------------------------------------------------------------|-------|----------------|
-| Windows | x86_64      | exe      | [下载](https://download.clipshare.coclyun.top/releases/clipshare/1.5.2/clipshare-1.5.2+29-windows-setup.exe) | 1.5.2 | Windows10+，安装版 |
-| Windows | x86_64      | zip      | [下载](https://download.clipshare.coclyun.top/releases/clipshare/1.5.2/clipshare-1.5.2+29-windows-setup.zip) | 1.5.2 | Windows10+，便携版 |
-| Android | arm64-v8a   | apk      | [下载](https://download.clipshare.coclyun.top/releases/clipshare/1.5.2/app-arm64-v8a-release-v1.5.2.apk)     | 1.5.2 | Android 7.0    |
-| Android | armeabi-v7a | apk      | [下载](https://download.clipshare.coclyun.top/releases/clipshare/1.5.2/app-armeabi-v7a-release-v1.5.2.apk)   | 1.5.2 | Android 7.0    |
-| Android | x86_64      | apk      | [下载](https://download.clipshare.coclyun.top/releases/clipshare/1.5.2/app-x86_64-release-v1.5.2.apk)        | 1.5.2 | Android 7.0    |
-| Linux   | x86_64      | AppImage | [下载](https://download.clipshare.coclyun.top/releases/clipshare/1.5.2/clipshare-1.5.2+29-linux.AppImage)    | 1.5.2 | -              |
-| Linux   | x86_64      | deb      | [下载](https://download.clipshare.coclyun.top/releases/clipshare/1.5.2/clipshare-1.5.2+29-linux.deb)         | 1.5.2 | -              |
-| Linux   | x86_64      | rpm      | [下载](https://download.clipshare.coclyun.top/releases/clipshare/1.5.2/clipshare-1.5.2+29-linux.rpm)         | 1.5.2 | -              |
-| MacOS   | 通用架构        | dmg      | [下载](https://download.clipshare.coclyun.top/releases/clipshare/1.5.2/clipshare-1.5.2+29-macos.dmg)         | 1.5.2 | MacOS 10.15+   |
-| IOS     | arm64        | ipa      | [下载](https://download.clipshare.coclyun.top/releases/clipshare/1.5.2/clipshare-1.5.2-29-nosign.ipa)        | 1.5.2 | IOS14+         |
+| Windows | x86_64      | exe      | [下载](https://download.clipshare.coclyun.top/releases/clipshare/1.5.3/clipshare-1.5.3+30-windows-setup.exe) | 1.5.3 | Windows10+，安装版 |
+| Windows | x86_64      | zip      | [下载](https://download.clipshare.coclyun.top/releases/clipshare/1.5.3/clipshare-1.5.3+30-windows-setup.zip) | 1.5.3 | Windows10+，便携版 |
+| Android | arm64-v8a   | apk      | [下载](https://download.clipshare.coclyun.top/releases/clipshare/1.5.3/app-arm64-v8a-release-v1.5.3.apk)     | 1.5.3 | Android 7.0    |
+| Android | armeabi-v7a | apk      | [下载](https://download.clipshare.coclyun.top/releases/clipshare/1.5.3/app-armeabi-v7a-release-v1.5.3.apk)   | 1.5.3 | Android 7.0    |
+| Android | x86_64      | apk      | [下载](https://download.clipshare.coclyun.top/releases/clipshare/1.5.3/app-x86_64-release-v1.5.3.apk)        | 1.5.3 | Android 7.0    |
+| Linux   | x86_64      | AppImage | [下载](https://download.clipshare.coclyun.top/releases/clipshare/1.5.3/clipshare-1.5.3+30-linux.AppImage)    | 1.5.3 | -              |
+| Linux   | x86_64      | deb      | [下载](https://download.clipshare.coclyun.top/releases/clipshare/1.5.3/clipshare-1.5.3+30-linux.deb)         | 1.5.3 | -              |
+| Linux   | x86_64      | rpm      | [下载](https://download.clipshare.coclyun.top/releases/clipshare/1.5.3/clipshare-1.5.3+30-linux.rpm)         | 1.5.3 | -              |
+| MacOS   | 通用架构        | dmg      | [下载](https://download.clipshare.coclyun.top/releases/clipshare/1.5.3/clipshare-1.5.3+30-macos.dmg)         | 1.5.3 | MacOS 10.15+   |
+| IOS     | arm64        | ipa      | [下载](https://download.clipshare.coclyun.top/releases/clipshare/1.5.3/clipshare-1.5.3-30-nosign.ipa)        | 1.5.3 | IOS14+         |
 
 > 更多历史版本请前往 [Github Releases](https://github.com/aa2013/ClipShare/releases) 下载。
 
 ## 📌 更新日志
+
+### 🏷️ v1.5.3 - 2026-08-21
+
+> 注意，此版本不兼容旧版本(<1.5.0)设备连接
+
+#### 通用
+
+🛠️ 修复 正则黑名单模式下即使未命中也会终止导致后续规则失效  
+
+#### 桌面端
+
+✨ 新增 历史弹窗粘贴触发行为设置，支持单击粘贴  
+✨ 新增 历史弹窗失焦隐藏时支持固定  
+🛠️ 修复 历史弹窗搜索框无法输入文字，支持实时搜索  
+🛠️ 修复 历史弹窗搜索词关闭后未清除、光标位于搜索栏时弹窗闪一下消失  
+⚡ 优化 弹窗失去焦点隐藏逻辑  
+
+#### Android
+
+🛠️ 修复 保存图片在默认配置下失败的问题  
+🛠️ 修复 截图复制可能存在的删除原始文件问题  
+
+#### Windows
+
+🛠️ 修复 Windows 端持续提示使用位置权限的问题  
+⚡ 优化 Win+V 接管逻辑，仅在明确启用时生效  
+
+#### Linux
+
+--
+
+#### MacOS
+
+--
+
+#### iOS
+
+--
 
 ### 🏷️ v1.5.2 - 2026-08-10
 

@@ -1,27 +1,72 @@
 {
   "downloads": {
     "Windows": {
-      "url": "https://download.clipshare.coclyun.top/releases/clipshare/1.5.2/clipshare-1.5.2+29-windows-setup.exe",
-      "version": "1.5.2"
+      "url": "https://download.clipshare.coclyun.top/releases/clipshare/1.5.3/clipshare-1.5.3+30-windows-setup.exe",
+      "version": "1.5.3"
     },
     "Android": {
-      "url": "https://download.clipshare.coclyun.top/releases/clipshare/1.5.2/app-arm64-v8a-release-v1.5.2.apk",
-      "version": "1.5.2"
+      "url": "https://download.clipshare.coclyun.top/releases/clipshare/1.5.3/app-arm64-v8a-release-v1.5.3.apk",
+      "version": "1.5.3"
     },
     "Linux": {
-      "url": "https://download.clipshare.coclyun.top/releases/clipshare/1.5.2/clipshare-1.5.2+29-linux.deb",
-      "version": "1.5.2"
+      "url": "https://download.clipshare.coclyun.top/releases/clipshare/1.5.3/clipshare-1.5.3+30-linux.deb",
+      "version": "1.5.3"
     },
     "MacOS": {
-      "url": "https://download.clipshare.coclyun.top/releases/clipshare/1.5.2/clipshare-1.5.2+29-macos.dmg",
-      "version": "1.5.2"
+      "url": "https://download.clipshare.coclyun.top/releases/clipshare/1.5.3/clipshare-1.5.3+30-macos.dmg",
+      "version": "1.5.3"
     },
     "IOS": {
-      "url": "https://download.clipshare.coclyun.top/releases/clipshare/1.5.2/clipshare-1.5.2-29-nosign.ipa",
-      "version": "1.5.2"
+      "url": "https://download.clipshare.coclyun.top/releases/clipshare/1.5.3/clipshare-1.5.3-30-nosign.ipa",
+      "version": "1.5.3"
     }
   },
   "logs": [
+    {
+      "platform": "MacOS",
+      "date": "2026-08-21",
+      "version": {
+        "name": "1.5.3",
+        "code": "30"
+      },
+      "desc": "Note: This version is not compatible with connections from older devices(<1.5.0)\n✨ Added history popup paste trigger behavior setting, supports single-click paste\n✨ Added pin for history popup when hiding on blur\n🛠️ Fixed regex rules in blacklist mode stopping even when not matched, causing subsequent rules to fail\n🛠️ Fixed history popup search box not accepting input, supports real-time search\n🛠️ Fixed search keyword not cleared after reopening, and popup flashing away when cursor is in search bar\n⚡ Improved popup hide-on-blur logic"
+    },
+    {
+      "platform": "Linux",
+      "date": "2026-08-21",
+      "version": {
+        "name": "1.5.3",
+        "code": "30"
+      },
+      "desc": "Note: This version is not compatible with connections from older devices(<1.5.0)\n✨ Added history popup paste trigger behavior setting, supports single-click paste\n✨ Added pin for history popup when hiding on blur\n🛠️ Fixed regex rules in blacklist mode stopping even when not matched, causing subsequent rules to fail\n🛠️ Fixed history popup search box not accepting input, supports real-time search\n🛠️ Fixed search keyword not cleared after reopening, and popup flashing away when cursor is in search bar\n⚡ Improved popup hide-on-blur logic"
+    },
+    {
+      "platform": "Windows",
+      "date": "2026-08-21",
+      "version": {
+        "name": "1.5.3",
+        "code": "30"
+      },
+      "desc": "Note: This version is not compatible with connections from older devices(<1.5.0)\n✨ Added history popup paste trigger behavior setting, supports single-click paste\n✨ Added pin for history popup when hiding on blur\n🛠️ Fixed regex rules in blacklist mode stopping even when not matched, causing subsequent rules to fail\n🛠️ Fixed history popup search box not accepting input, supports real-time search\n🛠️ Fixed search keyword not cleared after reopening, and popup flashing away when cursor is in search bar\n🛠️ Fixed Windows persistently prompting for location permission\n⚡ Improved popup hide-on-blur logic\n⚡ Improved Win+V takeover logic, only active when explicitly enabled"
+    },
+    {
+      "platform": "Android",
+      "date": "2026-08-21",
+      "version": {
+        "name": "1.5.3",
+        "code": "30"
+      },
+      "desc": "Note: This version is not compatible with connections from older devices(<1.5.0)\n🛠️ Fixed regex rules in blacklist mode stopping even when not matched, causing subsequent rules to fail\n🛠️ Fixed image saving failing under default configuration\n🛠️ Fixed potential deletion of original file during screenshot copy"
+    },
+    {
+      "platform": "IOS",
+      "date": "2026-08-21",
+      "version": {
+        "name": "1.5.3",
+        "code": "30"
+      },
+      "desc": "Note: This version is not compatible with connections from older devices(<1.5.0)\n🛠️ Fixed regex rules in blacklist mode stopping even when not matched, causing subsequent rules to fail"
+    },
     {
       "platform": "MacOS",
       "date": "2026-08-10",

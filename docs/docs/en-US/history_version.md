@@ -6,20 +6,58 @@ aside: "left"
 
 | Platform | Architecture | Format   | Download                                                                                                         | Version | Notes                  |
 |----------|--------------|----------|------------------------------------------------------------------------------------------------------------------|---------|------------------------|
-| Windows  | x86_64       | exe      | [Download](https://download.clipshare.coclyun.top/releases/clipshare/1.5.2/clipshare-1.5.2+29-windows-setup.exe) | 1.5.2   | Windows 10+, Installer |
-| Windows  | x86_64       | zip      | [Download](https://download.clipshare.coclyun.top/releases/clipshare/1.5.2/clipshare-1.5.2+29-windows-setup.zip) | 1.5.2   | Windows 10+, Portable  |
-| Android  | arm64-v8a    | apk      | [Download](https://download.clipshare.coclyun.top/releases/clipshare/1.5.2/app-arm64-v8a-release-v1.5.2.apk)     | 1.5.2   | Android 7.0            |
-| Android  | armeabi-v7a  | apk      | [Download](https://download.clipshare.coclyun.top/releases/clipshare/1.5.2/app-armeabi-v7a-release-v1.5.2.apk)   | 1.5.2   | Android 7.0            |
-| Android  | x86_64       | apk      | [Download](https://download.clipshare.coclyun.top/releases/clipshare/1.5.2/app-x86_64-release-v1.5.2.apk)        | 1.5.2   | Android 7.0            |
-| Linux    | x86_64       | AppImage | [Download](https://download.clipshare.coclyun.top/releases/clipshare/1.5.2/clipshare-1.5.2+29-linux.AppImage)    | 1.5.2   | -                      |
-| Linux    | x86_64       | deb      | [Download](https://download.clipshare.coclyun.top/releases/clipshare/1.5.2/clipshare-1.5.2+29-linux.deb)         | 1.5.2   | -                      |
-| Linux    | x86_64       | rpm      | [Download](https://download.clipshare.coclyun.top/releases/clipshare/1.5.2/clipshare-1.5.2+29-linux.rpm)         | 1.5.2   | -                      |
-| MacOS    | Universal    | dmg      | [Download](https://download.clipshare.coclyun.top/releases/clipshare/1.5.2/clipshare-1.5.2+29-macos.dmg)         | 1.5.2   | MacOS 10.15+           |
-| IOS      | arm64        | ipa      | [Download](https://download.clipshare.coclyun.top/releases/clipshare/1.5.2/clipshare-1.5.2-29-nosign.ipa)        | 1.5.2   | IOS14+                 |
+| Windows  | x86_64       | exe      | [Download](https://download.clipshare.coclyun.top/releases/clipshare/1.5.3/clipshare-1.5.3+30-windows-setup.exe) | 1.5.3   | Windows 10+, Installer |
+| Windows  | x86_64       | zip      | [Download](https://download.clipshare.coclyun.top/releases/clipshare/1.5.3/clipshare-1.5.3+30-windows-setup.zip) | 1.5.3   | Windows 10+, Portable  |
+| Android  | arm64-v8a    | apk      | [Download](https://download.clipshare.coclyun.top/releases/clipshare/1.5.3/app-arm64-v8a-release-v1.5.3.apk)     | 1.5.3   | Android 7.0            |
+| Android  | armeabi-v7a  | apk      | [Download](https://download.clipshare.coclyun.top/releases/clipshare/1.5.3/app-armeabi-v7a-release-v1.5.3.apk)   | 1.5.3   | Android 7.0            |
+| Android  | x86_64       | apk      | [Download](https://download.clipshare.coclyun.top/releases/clipshare/1.5.3/app-x86_64-release-v1.5.3.apk)        | 1.5.3   | Android 7.0            |
+| Linux    | x86_64       | AppImage | [Download](https://download.clipshare.coclyun.top/releases/clipshare/1.5.3/clipshare-1.5.3+30-linux.AppImage)    | 1.5.3   | -                      |
+| Linux    | x86_64       | deb      | [Download](https://download.clipshare.coclyun.top/releases/clipshare/1.5.3/clipshare-1.5.3+30-linux.deb)         | 1.5.3   | -                      |
+| Linux    | x86_64       | rpm      | [Download](https://download.clipshare.coclyun.top/releases/clipshare/1.5.3/clipshare-1.5.3+30-linux.rpm)         | 1.5.3   | -                      |
+| MacOS    | Universal    | dmg      | [Download](https://download.clipshare.coclyun.top/releases/clipshare/1.5.3/clipshare-1.5.3+30-macos.dmg)         | 1.5.3   | MacOS 10.15+           |
+| IOS      | arm64        | ipa      | [Download](https://download.clipshare.coclyun.top/releases/clipshare/1.5.3/clipshare-1.5.3-30-nosign.ipa)        | 1.5.3   | IOS14+                 |
 
 > For more historical versions, please visit [Github Releases](https://github.com/aa2013/ClipShare/releases).
 
 ## 📌 Release Notes
+
+### 🏷️ v1.5.3 - 2026-08-21
+
+> Note: this version is not compatible with connections to older devices(<1.5.0).
+
+#### General
+
+🛠️ Fixed regex rules in blacklist mode stopping even when not matched, causing subsequent rules to fail  
+
+#### Desktop
+
+✨ Added history popup paste trigger behavior setting, supports single-click paste  
+✨ Added pin for history popup when hiding on blur  
+🛠️ Fixed history popup search box not accepting input, supports real-time search  
+🛠️ Fixed search keyword not cleared after reopening, and popup flashing away when cursor is in search bar  
+⚡ Improved popup hide-on-blur logic  
+
+#### Android
+
+🛠️ Fixed image saving failing under default configuration  
+🛠️ Fixed potential deletion of original file during screenshot copy  
+
+#### Windows
+
+🛠️ Fixed Windows persistently prompting for location permission  
+⚡ Improved Win+V takeover logic, only active when explicitly enabled  
+
+#### Linux
+
+--
+
+#### MacOS
+
+--
+
+#### iOS
+
+--
 
 ### 🏷️ v1.5.2 - 2026-08-10
 

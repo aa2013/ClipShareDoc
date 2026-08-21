@@ -11,7 +11,7 @@ hero:
     alt: ClipShare
   actions:
     - theme: brand
-      text: 立即下载 V1.5.2
+      text: 立即下载 V1.5.3
       link: ./download
     - theme: alt
       text: 使用说明

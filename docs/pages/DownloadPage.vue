@@ -161,7 +161,10 @@ watch(showPlatform, async () => {
             </div>
             <div v-else class="log-list">
               <div class="log-item" v-for="item in logs">
-                <div class="log-date">v{{ item.version?.name }} · {{ item['date'] }}</div>
+                <div class="log-date">
+                  <div class="log-version">v{{ item.version?.name }}</div>
+                  <div class="log-date-text">{{ item['date'] }}</div>
+                </div>
                 <pre class="log-desc">{{ item['desc'] }}</pre>
               </div>
             </div>
@@ -331,14 +334,23 @@ watch(showPlatform, async () => {
 }
 
 .log-date {
+  position: sticky;
+  top: 0;
+  z-index: 1;
   flex-shrink: 0;
   font-size: 11px;
   color: var(--vp-c-brand-1);
   background: var(--vp-c-brand-soft);
-  padding: 2px 8px;
+  padding: 3px 8px;
   border-radius: 4px;
-  white-space: nowrap;
-  margin-top: 1px;
+  text-align: left;
+  line-height: 1.5;
+  margin-top: 0;
+}
+
+.log-version {
+  font-size: 12px;
+  font-weight: 600;
 }
 
 .log-desc {

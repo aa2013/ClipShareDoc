@@ -6,20 +6,52 @@ aside: "left"
 
 | 平台      | 架构          | 格式       | 下载                                                                                                         | 版本    | 备注             |
 |---------|-------------|----------|------------------------------------------------------------------------------------------------------------|-------|----------------|
-| Windows | x86_64      | exe      | [下载](https://download.clipshare.coclyun.top/releases/clipshare/1.5.3/clipshare-1.5.3+30-windows-setup.exe) | 1.5.3 | Windows10+，安装版 |
-| Windows | x86_64      | zip      | [下载](https://download.clipshare.coclyun.top/releases/clipshare/1.5.3/clipshare-1.5.3+30-windows-setup.zip) | 1.5.3 | Windows10+，便携版 |
-| Android | arm64-v8a   | apk      | [下载](https://download.clipshare.coclyun.top/releases/clipshare/1.5.3/app-arm64-v8a-release-v1.5.3.apk)     | 1.5.3 | Android 7.0    |
-| Android | armeabi-v7a | apk      | [下载](https://download.clipshare.coclyun.top/releases/clipshare/1.5.3/app-armeabi-v7a-release-v1.5.3.apk)   | 1.5.3 | Android 7.0    |
-| Android | x86_64      | apk      | [下载](https://download.clipshare.coclyun.top/releases/clipshare/1.5.3/app-x86_64-release-v1.5.3.apk)        | 1.5.3 | Android 7.0    |
-| Linux   | x86_64      | AppImage | [下载](https://download.clipshare.coclyun.top/releases/clipshare/1.5.3/clipshare-1.5.3+30-linux.AppImage)    | 1.5.3 | -              |
-| Linux   | x86_64      | deb      | [下载](https://download.clipshare.coclyun.top/releases/clipshare/1.5.3/clipshare-1.5.3+30-linux.deb)         | 1.5.3 | -              |
-| Linux   | x86_64      | rpm      | [下载](https://download.clipshare.coclyun.top/releases/clipshare/1.5.3/clipshare-1.5.3+30-linux.rpm)         | 1.5.3 | -              |
-| MacOS   | 通用架构        | dmg      | [下载](https://download.clipshare.coclyun.top/releases/clipshare/1.5.3/clipshare-1.5.3+30-macos.dmg)         | 1.5.3 | MacOS 10.15+   |
-| IOS     | arm64        | ipa      | [下载](https://download.clipshare.coclyun.top/releases/clipshare/1.5.3/clipshare-1.5.3-30-nosign.ipa)        | 1.5.3 | IOS14+         |
+| Windows | x86_64      | exe      | [下载](https://download.clipshare.coclyun.top/releases/clipshare/1.5.4/clipshare-1.5.4+31-windows-setup.exe) | 1.5.4 | Windows10+，安装版 |
+| Windows | x86_64      | zip      | [下载](https://download.clipshare.coclyun.top/releases/clipshare/1.5.4/clipshare-1.5.4+31-windows-setup.zip) | 1.5.4 | Windows10+，便携版 |
+| Android | arm64-v8a   | apk      | [下载](https://download.clipshare.coclyun.top/releases/clipshare/1.5.4/app-arm64-v8a-release-v1.5.4.apk)     | 1.5.4 | Android 7.0    |
+| Android | armeabi-v7a | apk      | [下载](https://download.clipshare.coclyun.top/releases/clipshare/1.5.4/app-armeabi-v7a-release-v1.5.4.apk)   | 1.5.4 | Android 7.0    |
+| Android | x86_64      | apk      | [下载](https://download.clipshare.coclyun.top/releases/clipshare/1.5.4/app-x86_64-release-v1.5.4.apk)        | 1.5.4 | Android 7.0    |
+| Linux   | x86_64      | AppImage | [下载](https://download.clipshare.coclyun.top/releases/clipshare/1.5.4/clipshare-1.5.4+31-linux.AppImage)    | 1.5.4 | -              |
+| Linux   | x86_64      | deb      | [下载](https://download.clipshare.coclyun.top/releases/clipshare/1.5.4/clipshare-1.5.4+31-linux.deb)         | 1.5.4 | -              |
+| Linux   | x86_64      | rpm      | [下载](https://download.clipshare.coclyun.top/releases/clipshare/1.5.4/clipshare-1.5.4+31-linux.rpm)         | 1.5.4 | -              |
+| MacOS   | 通用架构        | dmg      | [下载](https://download.clipshare.coclyun.top/releases/clipshare/1.5.4/clipshare-1.5.4+31-macos.dmg)         | 1.5.4 | MacOS 10.15+   |
+| IOS     | arm64        | ipa      | [下载](https://download.clipshare.coclyun.top/releases/clipshare/1.5.4/clipshare-1.5.4-31-nosign.ipa)        | 1.5.4 | IOS14+         |
 
 > 更多历史版本请前往 [Github Releases](https://github.com/aa2013/ClipShare/releases) 下载。
 
 ## 📌 更新日志
+
+### 🏷️ v1.5.4 - 2026-09-02
+
+> 注意，此版本不兼容旧版本(<1.5.0)设备连接
+
+#### 通用
+
+--
+
+#### 桌面端
+
+🛠️ 修复 桌面端 拖拽有可能卡死的问题  
+
+#### Android
+
+✨ 新增 移动端 接收文件后可选发起通知  
+
+#### Windows
+
+--
+
+#### Linux
+
+--
+
+#### MacOS
+
+--
+
+#### iOS
+
+✨ 新增 移动端 接收文件后可选发起通知  
 
 ### 🏷️ v1.5.3 - 2026-08-21
 

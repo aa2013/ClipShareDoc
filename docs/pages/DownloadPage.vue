@@ -1,5 +1,5 @@
 ﻿<script setup>
-import { Android, MicrosoftWindows, AppleIos, Apple, Linux, History, ChevronRight, FileDocumentOutline } from "mdue";
+import { Android, MicrosoftWindows, AppleIos, Apple, Linux, History, ChevronRight, FileDocumentOutline, Information } from "mdue";
 import { computed, onMounted, ref, watch } from "vue";
 import { useData, useRoute } from "vitepress";
 import { UAParser } from "ua-parser-js";
@@ -9,6 +9,7 @@ const ZH_TEXT = {
   updateLogTitle: "更新日志",
   moreLogs: "更多日志",
   downloadNow: "立即下载",
+  usageGuide: "查看 {platform} 系统使用说明",
 };
 
 const EN_TEXT = {
@@ -16,6 +17,7 @@ const EN_TEXT = {
   updateLogTitle: "Release Notes",
   moreLogs: "More logs",
   downloadNow: "Download",
+  usageGuide: "View {platform} Usage Guide",
 };
 
 const OS_Windows = "Windows";
@@ -48,6 +50,22 @@ const messages = computed(() => (isEnglish.value ? EN_TEXT : ZH_TEXT));
 const pageBgClass = computed(() => (isDark.value ? "download-page-bg-dark" : "download-page-bg-light"));
 const moreLogsHref = computed(() => (isEnglish.value ? "/en-US/history_version.html" : "/zh-CN/history_version.html"));
 const versionInfoPath = computed(() => (isEnglish.value ? "/version-info.en.json" : "/version-info.json"));
+
+/** 使用说明链接映射 */
+const usageLinks = {
+  MacOS: { zh: "/zh-CN/usages/macos.html", en: "/en-US/usages/macos.html" },
+  Android: { zh: "/zh-CN/usages/android.html", en: "/en-US/usages/android.html" },
+};
+
+/** 当前平台是否有使用说明 */
+const hasUsageGuide = computed(() => usageLinks[showPlatform.value] !== undefined);
+
+/** 当前平台的使用说明链接 */
+const usageGuideHref = computed(() => {
+  const link = usageLinks[showPlatform.value];
+  if (!link) return "";
+  return isEnglish.value ? link.en : link.zh;
+});
 
 function switchShowPlatform(platform) {
   showPlatform.value = platform
@@ -192,6 +210,13 @@ watch(showPlatform, async () => {
             {{ messages.downloadNow }}（{{ showPlatform }}）{{
               downloads[showPlatform]?.version
             }}{{ showPlatform === 'Linux' ? ' .deb' : '' }}
+          </a>
+        </div>
+        <div v-if="hasUsageGuide" class="usage-guide-wrap">
+          <a :href="usageGuideHref" target="_blank" class="usage-guide-link">
+            <Information class="usage-guide-icon" />
+            {{ messages.usageGuide.replace('{platform}', showPlatform) }}
+            <ChevronRight class="usage-guide-arrow" />
           </a>
         </div>
       </div>
@@ -389,6 +414,52 @@ watch(showPlatform, async () => {
 .more-logs-arrow {
   width: 16px;
   height: 16px;
+}
+
+.usage-guide-wrap {
+  display: flex;
+  justify-content: center;
+  margin-top: 16px;
+}
+
+.usage-guide-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 16px;
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--vp-c-brand-1);
+  background: transparent;
+  border: 1px dashed var(--vp-c-brand-2);
+  border-radius: 20px;
+  text-decoration: none;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.usage-guide-link:hover {
+  color: var(--vp-c-brand-3);
+  background: var(--vp-c-brand-soft);
+  border-color: var(--vp-c-brand-3);
+  border-style: solid;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  text-decoration: none;
+}
+
+.usage-guide-icon {
+  width: 16px;
+  height: 16px;
+}
+
+.usage-guide-arrow {
+  width: 14px;
+  height: 14px;
+  transition: transform 0.3s ease;
+}
+
+.usage-guide-link:hover .usage-guide-arrow {
+  transform: translateX(3px);
 }
 
 </style>

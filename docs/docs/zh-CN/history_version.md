@@ -6,20 +6,56 @@ aside: "left"
 
 | 平台      | 架构          | 格式       | 下载                                                                                                         | 版本    | 备注             |
 |---------|-------------|----------|------------------------------------------------------------------------------------------------------------|-------|----------------|
-| Windows | x86_64      | exe      | [下载](https://download.clipshare.coclyun.top/releases/clipshare/1.5.4/clipshare-1.5.4+31-windows-setup.exe) | 1.5.4 | Windows10+，安装版 |
-| Windows | x86_64      | zip      | [下载](https://download.clipshare.coclyun.top/releases/clipshare/1.5.4/clipshare-1.5.4+31-windows-setup.zip) | 1.5.4 | Windows10+，便携版 |
-| Android | arm64-v8a   | apk      | [下载](https://download.clipshare.coclyun.top/releases/clipshare/1.5.4/app-arm64-v8a-release-v1.5.4.apk)     | 1.5.4 | Android 7.0    |
-| Android | armeabi-v7a | apk      | [下载](https://download.clipshare.coclyun.top/releases/clipshare/1.5.4/app-armeabi-v7a-release-v1.5.4.apk)   | 1.5.4 | Android 7.0    |
-| Android | x86_64      | apk      | [下载](https://download.clipshare.coclyun.top/releases/clipshare/1.5.4/app-x86_64-release-v1.5.4.apk)        | 1.5.4 | Android 7.0    |
-| Linux   | x86_64      | AppImage | [下载](https://download.clipshare.coclyun.top/releases/clipshare/1.5.4/clipshare-1.5.4+31-linux.AppImage)    | 1.5.4 | -              |
-| Linux   | x86_64      | deb      | [下载](https://download.clipshare.coclyun.top/releases/clipshare/1.5.4/clipshare-1.5.4+31-linux.deb)         | 1.5.4 | -              |
-| Linux   | x86_64      | rpm      | [下载](https://download.clipshare.coclyun.top/releases/clipshare/1.5.4/clipshare-1.5.4+31-linux.rpm)         | 1.5.4 | -              |
-| MacOS   | 通用架构        | dmg      | [下载](https://download.clipshare.coclyun.top/releases/clipshare/1.5.4/clipshare-1.5.4+31-macos.dmg)         | 1.5.4 | MacOS 10.15+   |
-| IOS     | arm64        | ipa      | [下载](https://download.clipshare.coclyun.top/releases/clipshare/1.5.4/clipshare-1.5.4-31-nosign.ipa)        | 1.5.4 | IOS14+         |
+| Windows | x86_64      | exe      | [下载](https://download.clipshare.coclyun.top/releases/clipshare/1.5.5/clipshare-1.5.5+32-setup.exe) | 1.5.5 | Windows10+，安装版 |
+| Windows | x86_64      | zip      | [下载](https://download.clipshare.coclyun.top/releases/clipshare/1.5.5/clipshare-1.5.5+32-setup.zip) | 1.5.5 | Windows10+，便携版 |
+| Android | arm64-v8a   | apk      | [下载](https://download.clipshare.coclyun.top/releases/clipshare/1.5.5/app-arm64-v8a-release-v1.5.5.apk)     | 1.5.5 | Android 7.0    |
+| Android | armeabi-v7a | apk      | [下载](https://download.clipshare.coclyun.top/releases/clipshare/1.5.5/app-armeabi-v7a-release-v1.5.5.apk)   | 1.5.5 | Android 7.0    |
+| Android | x86_64      | apk      | [下载](https://download.clipshare.coclyun.top/releases/clipshare/1.5.5/app-x86_64-release-v1.5.5.apk)        | 1.5.5 | Android 7.0    |
+| Linux   | x86_64      | AppImage | [下载](https://download.clipshare.coclyun.top/releases/clipshare/1.5.5/clipshare-1.5.5+32.AppImage)    | 1.5.5 | glibc >= 2.34 |
+| Linux   | x86_64      | deb      | [下载](https://download.clipshare.coclyun.top/releases/clipshare/1.5.5/clipshare-1.5.5+32.deb)         | 1.5.5 | glibc >= 2.34 |
+| Linux   | x86_64      | rpm      | [下载](https://download.clipshare.coclyun.top/releases/clipshare/1.5.5/clipshare-1.5.5+32.rpm)         | 1.5.5 | glibc >= 2.34 |
+| MacOS   | 通用架构        | dmg      | [下载](https://download.clipshare.coclyun.top/releases/clipshare/1.5.5/clipshare-1.5.5+32.dmg)         | 1.5.5 | MacOS 10.15+   |
+| IOS     | arm64        | ipa      | [下载](https://download.clipshare.coclyun.top/releases/clipshare/1.5.5/clipshare-1.5.5+32-nosign.ipa)        | 1.5.5 | IOS14+         |
 
 > 更多历史版本请前往 [Github Releases](https://github.com/aa2013/ClipShare/releases) 下载。
 
 ## 📌 更新日志
+
+### 🏷️ v1.5.5 - 2026-11-15
+
+> 注意，此版本不兼容旧版本(<1.5.0)设备连接
+
+#### 通用
+
+🛠️ 修复 WebDAV 上传时因父目录缺失导致上传失败的问题  
+🛠️ 修复 存储中转模式下 Tailscale 等虚拟网下设备无法自动直连的问题  
+🛠️ 修复 存储中转在线探活导致的端口泄露  
+⚡ 优化 提取内容本机自动复制，作用于所有类型  
+
+#### 桌面端
+
+--
+
+#### Android
+
+--
+
+#### Windows
+
+✨ 新增 Windows 端 文件发送快捷键支持从桌面获取已选择的文件  
+🛠️ 修复 Windows 端 部分情况下剪贴板锁未释放问题  
+
+#### Linux
+
+--
+
+#### MacOS
+
+--
+
+#### iOS
+
+--
 
 ### 🏷️ v1.5.4 - 2026-09-02
 

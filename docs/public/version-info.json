@@ -1,27 +1,72 @@
 {
   "downloads": {
     "Windows": {
-      "url": "https://download.clipshare.coclyun.top/releases/clipshare/1.5.4/clipshare-1.5.4+31-windows-setup.exe",
-      "version": "1.5.4"
+      "url": "https://download.clipshare.coclyun.top/releases/clipshare/1.5.5/clipshare-1.5.5+32-setup.exe",
+      "version": "1.5.5"
     },
     "Android": {
-      "url": "https://download.clipshare.coclyun.top/releases/clipshare/1.5.4/app-arm64-v8a-release-v1.5.4.apk",
-      "version": "1.5.4"
+      "url": "https://download.clipshare.coclyun.top/releases/clipshare/1.5.5/app-arm64-v8a-release-v1.5.5.apk",
+      "version": "1.5.5"
     },
     "Linux": {
-      "url": "https://download.clipshare.coclyun.top/releases/clipshare/1.5.4/clipshare-1.5.4+31-linux.deb",
-      "version": "1.5.4"
+      "url": "https://download.clipshare.coclyun.top/releases/clipshare/1.5.5/clipshare-1.5.5+32.deb",
+      "version": "1.5.5"
     },
     "MacOS": {
-      "url": "https://download.clipshare.coclyun.top/releases/clipshare/1.5.4/clipshare-1.5.4+31-macos.dmg",
-      "version": "1.5.4"
+      "url": "https://download.clipshare.coclyun.top/releases/clipshare/1.5.5/clipshare-1.5.5+32.dmg",
+      "version": "1.5.5"
     },
     "IOS": {
-      "url": "https://download.clipshare.coclyun.top/releases/clipshare/1.5.4/clipshare-1.5.4-31-nosign.ipa",
-      "version": "1.5.4"
+      "url": "https://download.clipshare.coclyun.top/releases/clipshare/1.5.5/clipshare-1.5.5+32-nosign.ipa",
+      "version": "1.5.5"
     }
   },
   "logs": [
+    {
+      "platform": "MacOS",
+      "date": "2026-11-15",
+      "version": {
+        "name": "1.5.5",
+        "code": "32"
+      },
+      "desc": "注意，此版本不兼容旧版本(<1.5.0)设备连接\n🛠️ 修复 WebDAV 上传时因父目录缺失导致上传失败的问题\n🛠️ 修复 存储中转模式下 Tailscale 等虚拟网下设备无法自动直连的问题\n🛠️ 修复 存储中转在线探活导致的端口泄露\n⚡ 优化 提取内容本机自动复制，作用于所有类型"
+    },
+    {
+      "platform": "Linux",
+      "date": "2026-11-15",
+      "version": {
+        "name": "1.5.5",
+        "code": "32"
+      },
+      "desc": "注意，此版本不兼容旧版本(<1.5.0)设备连接\n🛠️ 修复 WebDAV 上传时因父目录缺失导致上传失败的问题\n🛠️ 修复 存储中转模式下 Tailscale 等虚拟网下设备无法自动直连的问题\n🛠️ 修复 存储中转在线探活导致的端口泄露\n⚡ 优化 提取内容本机自动复制，作用于所有类型"
+    },
+    {
+      "platform": "Windows",
+      "date": "2026-11-15",
+      "version": {
+        "name": "1.5.5",
+        "code": "32"
+      },
+      "desc": "注意，此版本不兼容旧版本(<1.5.0)设备连接\n✨ 新增 Windows 端 文件发送快捷键支持从桌面获取已选择的文件\n🛠️ 修复 WebDAV 上传时因父目录缺失导致上传失败的问题\n🛠️ 修复 存储中转模式下 Tailscale 等虚拟网下设备无法自动直连的问题\n🛠️ 修复 存储中转在线探活导致的端口泄露\n🛠️ 修复 Windows 端 部分情况下剪贴板锁未释放问题\n⚡ 优化 提取内容本机自动复制，作用于所有类型"
+    },
+    {
+      "platform": "Android",
+      "date": "2026-11-15",
+      "version": {
+        "name": "1.5.5",
+        "code": "32"
+      },
+      "desc": "注意，此版本不兼容旧版本(<1.5.0)设备连接\n🛠️ 修复 WebDAV 上传时因父目录缺失导致上传失败的问题\n🛠️ 修复 存储中转模式下 Tailscale 等虚拟网下设备无法自动直连的问题\n🛠️ 修复 存储中转在线探活导致的端口泄露\n⚡ 优化 提取内容本机自动复制，作用于所有类型"
+    },
+    {
+      "platform": "IOS",
+      "date": "2026-11-15",
+      "version": {
+        "name": "1.5.5",
+        "code": "32"
+      },
+      "desc": "注意，此版本不兼容旧版本(<1.5.0)设备连接\n🛠️ 修复 WebDAV 上传时因父目录缺失导致上传失败的问题\n🛠️ 修复 存储中转模式下 Tailscale 等虚拟网下设备无法自动直连的问题\n🛠️ 修复 存储中转在线探活导致的端口泄露\n⚡ 优化 提取内容本机自动复制，作用于所有类型"
+    },
 
     {
       "platform": "MacOS",

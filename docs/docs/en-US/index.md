@@ -11,7 +11,7 @@ hero:
     alt: ClipShare
   actions:
     - theme: brand
-      text: Download V1.5.4 Now
+      text: Download V1.5.5 Now
       link: ./download
     - theme: alt
       text: Guides

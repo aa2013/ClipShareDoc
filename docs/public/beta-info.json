@@ -2,6 +2,7 @@
   "enabled": false,
   "version": "1.5.0-beta4",
   "date": "2026-07-25",
+  "code": 2026072501,
   "githubUrl": "https://github.com/aa2013/ClipShare/releases",
   "description": "新增自定义规则脚本，支持内容提取。优化Android悬浮窗交互和UI，提升中转存储、连接稳定性。iOS适配等",
   "downloads": {

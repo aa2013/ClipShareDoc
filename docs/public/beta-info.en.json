@@ -2,6 +2,7 @@
   "enabled": false,
   "version": "1.5.0-beta4",
   "date": "2026-07-25",
+  "code": 2026072501,
   "githubUrl": "https://github.com/aa2013/ClipShare/releases",
   "description": "Add custom rule scripts that support content extraction. Optimize Android floating window interaction and UI. iOS adaptation, Improve the stability of storage service,etc",
   "downloads": {

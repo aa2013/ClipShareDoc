@@ -1,30 +1,30 @@
 {
-  "enabled": false,
-  "version": "1.5.0-beta4",
-  "date": "2026-07-25",
-  "code": 2026072501,
+  "enabled": true,
+  "version": "2.0.0-beta1",
+  "date": "2026-12-28",
+  "code": 2026122802,
   "githubUrl": "https://github.com/aa2013/ClipShare/releases",
-  "description": "Add custom rule scripts that support content extraction. Optimize Android floating window interaction and UI. iOS adaptation, Improve the stability of storage service,etc",
+  "description": "✨ Brand-new UI and internal refactor: state management, database layer and multi-window base upgraded; history popup and file-send window reworked accordingly\n✨ Added customizable quick filters: add, remove and reorder quick items (content type / tag) with custom colors\n✨ Added locating the original position of a search result in the full history\n✨ Added custom history scripts: run a script from the context menu to rewrite content, with temporary preview or save\n✨ Added tray menu style option on Windows: follow system or app theme\n✨ Added beta update detection\n⚡ Improved logging enabled by default, with daily auto-cleanup keeping only the last 3 days\n⚡ Improved memory usage when resolving app sources on Android (app icons loaded on demand)\n⚡ Improved file transfer with MD5 verification; corrupted files are discarded on the receiving side, while transfers with older versions still verify byte size only\n⚡ Improved by removing the “record clipboard source via dumpsys” and “stop listening when screen turns off” settings",
   "downloads": {
     "Windows": {
-      "url": "https://download.clipshare.coclyun.top/releases/clipshare/1.5.0-beta4/clipshare-1.5.2026072501+26-windows-setup.exe",
-      "version": "1.5.0-beta4"
+      "url": "https://download.clipshare.coclyun.top/releases/clipshare/2.0.0-beta1/clipshare-2.0.0+32-setup.exe",
+      "version": "2.0.0"
     },
     "Android": {
-      "url": "https://download.clipshare.coclyun.top/releases/clipshare/1.5.0-beta4/app-arm64-v8a-release-v1.5.2026072501.apk",
-      "version": "1.5.0-beta4"
+      "url": "https://download.clipshare.coclyun.top/releases/clipshare/2.0.0-beta1/app-arm64-v8a-release-v2.0.0.apk",
+      "version": "2.0.0"
     },
     "Linux": {
-      "url": "https://download.clipshare.coclyun.top/releases/clipshare/1.5.0-beta4/clipshare-1.5.2026072501+26-linux.deb",
-      "version": "1.5.0-beta4"
+      "url": "https://download.clipshare.coclyun.top/releases/clipshare/2.0.0-beta1/clipshare-2.0.0+32.deb",
+      "version": "2.0.0"
     },
     "MacOS": {
-      "url": "https://download.clipshare.coclyun.top/releases/clipshare/1.5.0-beta4/clipshare-1.5.2026072501+26-macos.dmg",
-      "version": "1.5.0-beta4"
+      "url": "https://download.clipshare.coclyun.top/releases/clipshare/2.0.0-beta1/clipshare-2.0.0+32.dmg",
+      "version": "2.0.0"
     },
     "IOS": {
-      "url": "https://download.clipshare.coclyun.top/releases/clipshare/1.5.0-beta4/clipshare-1.5.2026072501-26-nosign.ipa",
-      "version": "1.5.0-beta4"
+      "url": "https://download.clipshare.coclyun.top/releases/clipshare/2.0.0-beta1/clipshare-2.0.0+32-nosign.ipa",
+      "version": "2.0.0"
     }
   }
 }

@@ -265,6 +265,8 @@ watch(
   line-height: 1.7;
   color: var(--vp-c-text-2);
   margin: 0 0 16px 0;
+  white-space: pre-wrap;
+  word-break: break-word;
 }
 
 .beta-warning {
@@ -272,13 +274,6 @@ watch(
   font-size: 13px;
   color: var(--vp-c-warning-2);
   line-height: 1.5;
-}
-
-.beta-desc {
-  font-size: 14px;
-  line-height: 1.7;
-  color: var(--vp-c-text-2);
-  margin: 0 0 16px 0;
 }
 
 .beta-toggle {
@@ -418,12 +413,5 @@ watch(
   width: 14px;
   height: 14px;
   margin-left: 4px;
-}
-
-.beta-warning {
-  margin: 0 0 14px 0;
-  font-size: 13px;
-  color: var(--vp-c-warning-2);
-  line-height: 1.5;
 }
 </style>

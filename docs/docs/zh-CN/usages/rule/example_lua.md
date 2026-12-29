@@ -37,7 +37,7 @@ extractedContent = code,
 tags = tags,
 
 -- 不阻止同步
-isSyncDisabled = params.isSyncDisabled or false,
+isSyncDisabled = params.preventSync or false,
 
 -- 不丢弃
 isDropped = false,

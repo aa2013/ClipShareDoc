@@ -37,7 +37,7 @@ return {
   tags = tags,
 
   -- Do not block sync
-  isSyncDisabled = params.isSyncDisabled or false,
+  isSyncDisabled = params.preventSync or false,
 
   -- Do not drop the content
   isDropped = false,

@@ -36,11 +36,12 @@ end
 |---|---|---|
 | `params.type` | `string` | 内容类型，可能是 `text`、`image`、`sms`、`notification` |
 | `params.source` | `string?` | 内容来源，可能是本地路径，也可能是 App 包名 |
+| `params.sourceName` | `string?` | 来源应用名称，如应用展示名 |
 | `params.title` | `string?` | 通知标题，仅通知类型通常有值 |
 | `params.content` | `string` | 原始内容 |
-| `params.extractedContent` | `string?` | 已提取内容 |
+| `params.extracted` | `string?` | 已提取内容 |
 | `params.tags` | `table?` | 现有标签列表 |
-| `params.isSyncDisabled` | `bool?` | 当前是否已被标记为阻止同步 |
+| `params.preventSync` | `bool?` | 当前是否已被标记为阻止同步 |
 
 类型后面的 `?` 表示该字段可能是 `nil`，使用前要做好空处理。
 
@@ -57,7 +58,7 @@ end
 ```lua
 local title = params.title or ""
 local tags = params.tags or {}
-local isSyncDisabled = params.isSyncDisabled or false
+local isSyncDisabled = params.preventSync or false
 ```
 
 如果不确定某个字段会不会为空，优先使用 `or` 提供默认值。
@@ -70,9 +71,9 @@ local isSyncDisabled = params.isSyncDisabled or false
 return {
   title = params.title,
   content = params.content,
-  extractedContent = params.extractedContent,
+  extractedContent = params.extracted,
   tags = params.tags or {},
-  isSyncDisabled = params.isSyncDisabled or false,
+  isSyncDisabled = params.preventSync or false,
   isDropped = false,
   isFinalRule = false,
 }
@@ -359,7 +360,7 @@ return {
   content = content,
   extractedContent = code,
   tags = tags,
-  isSyncDisabled = params.isSyncDisabled or false,
+  isSyncDisabled = params.preventSync or false,
   isDropped = false,
   isFinalRule = false,
 }

@@ -36,11 +36,12 @@ Available fields:
 |---|---|---|
 | `params.type` | `string` | Content type, possibly `text`, `image`, `sms`, or `notification` |
 | `params.source` | `string?` | Content source, possibly a local path or an app package name |
+| `params.sourceName` | `string?` | Display name of the source app |
 | `params.title` | `string?` | Notification title; usually only present for notification content |
 | `params.content` | `string` | Original content |
-| `params.extractedContent` | `string?` | Previously extracted content |
+| `params.extracted` | `string?` | Previously extracted content |
 | `params.tags` | `table?` | Existing tag list |
-| `params.isSyncDisabled` | `bool?` | Whether sync has already been marked as blocked |
+| `params.preventSync` | `bool?` | Whether sync has already been marked as blocked |
 
 `?` after a type means that the field may be `nil`; handle nullability before using it.
 
@@ -57,7 +58,7 @@ Or:
 ```lua
 local title = params.title or ""
 local tags = params.tags or {}
-local isSyncDisabled = params.isSyncDisabled or false
+local isSyncDisabled = params.preventSync or false
 ```
 
 If you are not sure whether a field may be nil, prefer using `or` to provide a default value.
@@ -70,9 +71,9 @@ The script must return a Lua table. It is recommended to always return a complet
 return {
   title = params.title,
   content = params.content,
-  extractedContent = params.extractedContent,
+  extractedContent = params.extracted,
   tags = params.tags or {},
-  isSyncDisabled = params.isSyncDisabled or false,
+  isSyncDisabled = params.preventSync or false,
   isDropped = false,
   isFinalRule = false,
 }
@@ -359,7 +360,7 @@ return {
   content = content,
   extractedContent = code,
   tags = tags,
-  isSyncDisabled = params.isSyncDisabled or false,
+  isSyncDisabled = params.preventSync or false,
   isDropped = false,
   isFinalRule = false,
 }
